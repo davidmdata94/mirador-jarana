@@ -29,7 +29,7 @@
   <!-- Precarga de las dos fuentes que se ven primero: evita el "salto" del texto -->
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fontsource/lobster@5.3.0/files/lobster-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.3.0/files/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=6">
+  <link rel="stylesheet" href="/styles.css?v=7">
 
   <!-- Datos estructurados: le dicen a Google que esto es la carta de un restaurante -->
   <script type="application/ld+json">
@@ -101,6 +101,15 @@
   <main>
     <!-- ===================== COCINA (tema amarillo / óxido) ===================== -->
     <div class="theme t-cocina">
+
+      <aside class="fresco reveal" aria-labelledby="h-fresco">
+        <svg class="fresco-leaf" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 56C8 26 28 8 58 6c-2 30-20 50-50 50Zm0 0L40 24"/></svg>
+        <p class="fresco-kicker">Así cocinamos</p>
+        <h2 id="h-fresco" class="fresco-title">Fresco</h2>
+        <p class="fresco-lead">Lo preparamos cuando tú lo pides.</p>
+        <p class="fresco-text">En nuestra cocina nada está hecho de antemano: cada plato se prepara al momento, para que llegue a tu mesa con el sabor y la calidad que viniste a buscar.</p>
+        <p class="fresco-sign">Bien hecho, vale la pena esperarlo.</p>
+      </aside>
 
       <figure class="banner reveal">
         <img src="https://images.unsplash.com/photo-1750461325551-02b7ea57625a?auto=format&amp;fit=crop&amp;w=900&amp;q=70" srcset="https://images.unsplash.com/photo-1750461325551-02b7ea57625a?auto=format&amp;fit=crop&amp;w=600&amp;q=70 600w, https://images.unsplash.com/photo-1750461325551-02b7ea57625a?auto=format&amp;fit=crop&amp;w=900&amp;q=70 900w, https://images.unsplash.com/photo-1750461325551-02b7ea57625a?auto=format&amp;fit=crop&amp;w=1400&amp;q=70 1400w" sizes="(min-width: 1040px) 1040px, 100vw" alt="Chorizos y carne asándose sobre la parrilla" loading="lazy" decoding="async" width="1400" height="560">

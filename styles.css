@@ -329,6 +329,47 @@ a { color: inherit; }
 .banner-mirador::after { background: linear-gradient(180deg, rgba(30,14,6,.6) 0%, rgba(30,14,6,.15) 30%, rgba(30,14,6,0) 45%); }
 .banner-mirador figcaption { top: clamp(1rem, 4vw, 1.8rem); bottom: auto; }
 
+/* ---------- Banner "Fresco": verde hierba sobre el amarillo de la cocina ---------- */
+.fresco {
+  position: relative; overflow: hidden; isolation: isolate;
+  margin: 0 auto clamp(1.8rem, 5vw, 2.6rem);
+  padding: clamp(2rem, 7vw, 3.4rem) var(--pad);
+  border-radius: 16px; text-align: center; color: #eef6e4;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #2f6b3a 0%, rgba(47,107,58,0) 60%),
+    #173a24;
+  box-shadow: 0 18px 40px -18px rgba(23,58,36,.7), inset 0 0 0 1px rgba(182,224,122,.18);
+}
+.fresco-leaf {
+  position: absolute; z-index: -1; right: -12px; bottom: -14px;
+  width: clamp(120px, 30vw, 200px); height: auto;
+  fill: rgba(182,224,122,.08); stroke: rgba(182,224,122,.22); stroke-width: 1.2; stroke-linecap: round;
+  transform: rotate(-8deg);
+}
+.fresco-kicker {
+  font-family: var(--font-display); font-weight: 500; text-transform: uppercase;
+  letter-spacing: .35em; font-size: .78rem; color: #b6e07a;
+}
+.fresco-title {
+  font-family: var(--font-script); font-weight: 400;
+  font-size: clamp(3.6rem, 17vw, 6.8rem); line-height: 1; margin: .2rem 0 .3rem;
+  color: #9fd56a;
+  background: linear-gradient(180deg, #d4f29b 15%, #8cc95a 85%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 14px rgba(0,0,0,.35));
+}
+.fresco-lead {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; font-size: clamp(1.1rem, 4.4vw, 1.45rem); color: #fff; text-wrap: balance;
+}
+.fresco-text { max-width: 44ch; margin: .8rem auto 0; font-size: clamp(1rem, 3.6vw, 1.1rem); line-height: 1.6; color: #d9e8cc; text-wrap: pretty; }
+.fresco-sign {
+  display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.2rem;
+  font-family: var(--font-script); font-size: clamp(1.3rem, 5vw, 1.6rem); color: #b6e07a;
+}
+.fresco-sign::before, .fresco-sign::after { content: ""; flex: none; width: 2rem; height: 1px; background: rgba(182,224,122,.5); }
+@media (max-width: 479px) { .fresco-sign { display: block; text-wrap: balance; } .fresco-sign::before, .fresco-sign::after { content: none; } }
+
 /* ---------- Galería "Nuestra tierra" ---------- */
 .gallery-title {
   margin: 2.6rem 0 1rem; text-align: center;
