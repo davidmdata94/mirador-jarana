@@ -458,14 +458,14 @@ ul.cols { gap: 0 2.5rem; }
 
 /* ---------- Ilustraciones del campo en los fondos ----------
    Dibujos de línea (img/campo/*.svg) usados como máscara: el color lo pone cada tema.
-   Van detrás del contenido (z-index -1), sin eventos, y en los márgenes laterales. */
+   Van grandes, detrás del contenido (z-index -1), sin eventos, con opacidad baja para no estorbar la lectura. */
 .theme { position: relative; isolation: isolate; }
 .theme::before, .theme::after {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background-color: var(--deco-c, currentColor); opacity: var(--deco-o, .12);
   -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
-  --x: max(-26px, calc(50vw - 520px - 150px));
-  --s1: 72px; --s2: 60px; --s3: 66px;
+  --x: -40px;
+  --s1: 170px; --s2: 150px; --s3: 160px;
 }
 .theme::before {
   -webkit-mask-image: var(--l1), var(--l2), var(--l3); mask-image: var(--l1), var(--l2), var(--l3);
@@ -479,25 +479,26 @@ ul.cols { gap: 0 2.5rem; }
   -webkit-mask-position: right var(--x) top 38%, right var(--x) top 70%, right var(--x) top 98%;
   mask-position: right var(--x) top 38%, right var(--x) top 70%, right var(--x) top 98%;
 }
-@media (min-width: 1240px) {
-  .theme::before, .theme::after { --s1: 128px; --s2: 104px; --s3: 116px; }
+@media (min-width: 720px) {
+  .theme::before, .theme::after { --x: -50px; --s1: 230px; --s2: 200px; --s3: 215px; }
 }
-@media (max-width: 719px) {
-  .theme::before, .theme::after { opacity: calc(var(--deco-o, .12) * .7); }
+@media (min-width: 1240px) {
+  /* Grandes y montados en parte sobre el contenido, siempre por detrás del texto */
+  .theme::before, .theme::after { --x: calc(50vw - 520px - 150px); --s1: 310px; --s2: 270px; --s3: 290px; }
 }
 
-.t-cocina  { --deco-c: #8a4a1c; --deco-o: .17;
+.t-cocina  { --deco-c: #8a4a1c; --deco-o: .12;
   --l1: url(/img/campo/vaca.svg); --l2: url(/img/campo/cebolla.svg); --l3: url(/img/campo/mazorca.svg);
   --r1: url(/img/campo/tomate.svg); --r2: url(/img/campo/cerdo.svg); --r3: url(/img/campo/gallina.svg); }
-.t-cortes  { --deco-c: #d6a840; --deco-o: .13;
+.t-cortes  { --deco-c: #d6a840; --deco-o: .09;
   --l1: url(/img/campo/lena.svg); --l2: url(/img/campo/cerdo.svg); --l3: url(/img/campo/cebolla.svg);
   --r1: url(/img/campo/vaca.svg); --r2: url(/img/campo/lena.svg); --r3: url(/img/campo/gallina.svg); }
-.t-bebidas { --deco-c: #9a3a2a; --deco-o: .15;
+.t-bebidas { --deco-c: #9a3a2a; --deco-o: .11;
   --l1: url(/img/campo/limon.svg); --l2: url(/img/campo/uchuva.svg); --l3: url(/img/campo/hierbabuena.svg);
   --r1: url(/img/campo/hierbabuena.svg); --r2: url(/img/campo/limon.svg); --r3: url(/img/campo/uchuva.svg); }
-.t-cafe    { --deco-c: #e8c9a0; --deco-o: .12;
+.t-cafe    { --deco-c: #e8c9a0; --deco-o: .09;
   --l1: url(/img/campo/cafe.svg); --l2: url(/img/campo/taza.svg); --l3: url(/img/campo/mazorca.svg);
   --r1: url(/img/campo/taza.svg); --r2: url(/img/campo/cafe.svg); --r3: url(/img/campo/gallina.svg); }
-.t-info    { --deco-c: #b5652e; --deco-o: .14;
+.t-info    { --deco-c: #b5652e; --deco-o: .11;
   --l1: url(/img/campo/cafe.svg); --l2: url(/img/campo/vaca.svg); --l3: none;
   --r1: url(/img/campo/gallina.svg); --r2: url(/img/campo/mazorca.svg); --r3: none; }
