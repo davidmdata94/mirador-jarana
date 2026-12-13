@@ -29,7 +29,7 @@
   <!-- Precarga de las dos fuentes que se ven primero: evita el "salto" del texto -->
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fontsource/lobster@5.3.0/files/lobster-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.3.0/files/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=10">
+  <link rel="stylesheet" href="/styles.css?v=11">
 
   <!-- Datos estructurados: le dicen a Google que esto es la carta de un restaurante -->
   <script type="application/ld+json">
@@ -210,34 +210,49 @@
           <p class="desc">150 g de churrasco con chimichurri, 150 g de lomo de cerdo con piña asada y 150 g de pechuga de pollo en salsa de champiñones. Acompañada de ensalada de la casa y papas en casco.</p>
         </article>
 
-        <ul class="items cols cols-2">
-          <li class="item">
-            <div class="row"><span class="name">Churrasco</span><span class="leader"></span><data class="price" value="45000">$45.000</data></div>
-            <p class="desc">400 g de churrasco madurado en corte tipo mariposa con ligeros toques de sal parrillera y pimienta. Acompañado de arroz, ensalada y papas en casco.</p>
-          </li>
-          <li class="item">
-            <div class="row"><span class="name">Lomo de cerdo</span><span class="leader"></span><data class="price" value="35000">$35.000</data></div>
-            <p class="desc">330 g de lomo de cerdo con ligeros toques de sal y pimienta. Acompañado de arroz, ensalada y papas en casco.</p>
-            <p class="extra">Gratinado <b>$40.000</b> · En champiñones <b>$44.000</b></p>
-          </li>
-          <li class="item">
-            <div class="row"><span class="name">Bife de chorizo</span><span class="leader"></span><data class="price" value="54000">$54.000</data></div>
-            <p class="desc">350 g de lomo ancho de res en bloque, madurado, con ligeros toques de sal parrillera y pimienta. Acompañado de ensalada de la casa y papas en casco.</p>
-          </li>
-          <li class="item">
-            <div class="row"><span class="name">Costillas BBQ</span><span class="leader"></span><data class="price" value="45000">$45.000</data></div>
-            <p class="desc">500 g de costillas de cerdo a la brasa bañadas en salsa BBQ y un toque de ajonjolí. Acompañadas de ensalada de la casa y papas en casco.</p>
-          </li>
-          <li class="item">
-            <div class="row"><span class="name">Rib Eye</span><span class="leader"></span><data class="price" value="54000">$54.000</data></div>
-            <p class="desc">350 g de lomo ancho de res en bloque con mayor porcentaje de grasa interna, madurado, con ligeros toques de sal parrillera y pimienta. Acompañado de ensalada de la casa y papas en casco.</p>
-          </li>
-          <li class="item">
-            <div class="row"><span class="name">Pechuga a la parrilla</span><span class="leader"></span><data class="price" value="35000">$35.000</data></div>
-            <p class="desc">330 g de pechuga a la parrilla con sal, pimienta y ajo. Acompañada de arroz, ensalada y papas en casco.</p>
-            <p class="extra">Gratinada <b>$40.000</b> · En champiñones <b>$44.000</b></p>
-          </li>
-        </ul>
+        <div class="cols cols-2">
+          <div class="group">
+            <h3 class="group-title pill">Con arroz</h3>
+            <ul class="items">
+            <li class="item">
+              <div class="row"><span class="name">Churrasco</span><span class="leader"></span><data class="price" value="45000">$45.000</data></div>
+              <p class="desc">400 g de churrasco madurado en corte tipo mariposa con ligeros toques de sal parrillera y pimienta. Acompañado de arroz, ensalada y papas en casco.</p>
+            </li>
+            <li class="item">
+              <div class="row"><span class="name">Lomo de cerdo</span><span class="leader"></span><data class="price" value="35000">$35.000</data></div>
+              <p class="desc">330 g de lomo de cerdo con ligeros toques de sal y pimienta. Acompañado de arroz, ensalada y papas en casco.</p>
+              <p class="extra">Gratinado <b>$40.000</b> · En champiñones <b>$44.000</b></p>
+            </li>
+            <li class="item">
+              <div class="row"><span class="name">Pechuga a la parrilla</span><span class="leader"></span><data class="price" value="35000">$35.000</data></div>
+              <p class="desc">330 g de pechuga a la parrilla con sal, pimienta y ajo. Acompañada de arroz, ensalada y papas en casco.</p>
+              <p class="extra">Gratinada <b>$40.000</b> · En champiñones <b>$44.000</b></p>
+            </li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="group-title pill">Cortes especiales</h3>
+            <ul class="items">
+            <li class="item">
+              <div class="row"><span class="name">Bife de chorizo</span><span class="leader"></span><data class="price" value="54000">$54.000</data></div>
+              <p class="desc">350 g de lomo ancho de res en bloque, madurado, con ligeros toques de sal parrillera y pimienta. Acompañado de ensalada de la casa y papas en casco.</p>
+            </li>
+            <li class="item">
+              <div class="row"><span class="name">Baby beef</span><span class="leader"></span><data class="price" value="57000">$57.000</data></div>
+              <p class="desc">300 g de lomo ancho de res en bloque, madurado, con ligeros toques de sal parrillera y pimienta. Acompañado de ensalada de la casa y papas en casco.</p>
+            </li>
+            <li class="item">
+              <div class="row"><span class="name">Rib Eye</span><span class="leader"></span><data class="price" value="54000">$54.000</data></div>
+              <p class="desc">350 g de lomo ancho de res en bloque con mayor porcentaje de grasa interna, madurado, con ligeros toques de sal parrillera y pimienta. Acompañado de ensalada de la casa y papas en casco.</p>
+            </li>
+            <li class="item">
+              <div class="row"><span class="name">Costillas BBQ</span><span class="leader"></span><data class="price" value="45000">$45.000</data></div>
+              <p class="desc">500 g de costillas de cerdo a la brasa bañadas en salsa BBQ y un toque de ajonjolí. Acompañadas de ensalada de la casa y papas en casco.</p>
+            </li>
+            </ul>
+          </div>
+        </div>
       </section>
     </div>
 

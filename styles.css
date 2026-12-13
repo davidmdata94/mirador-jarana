@@ -241,6 +241,7 @@ a { color: inherit; }
 }
 .t-cortes .section-title { color: #ee6a2f; border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); border-radius: 0; }
 .t-cortes .price { color: #f4c25a; }
+.t-cortes .group-title.pill { background: var(--gold); color: #1d1b1a; }
 .t-cortes .featured {
   border: 1px solid rgba(214, 168, 64, .55);
   border-radius: var(--radius);
